@@ -32,8 +32,15 @@ body {
 }
 
 .brand {
-    text-decoration: none;
-    color: #695600;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.brand-subtitle {
+    font-size: 13px;
+    color: #735c3a;
+    font-weight: 400;
 }
 
 .brand-title {
