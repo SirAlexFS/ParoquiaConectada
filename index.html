@@ -1,80 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Paróquia Conectada - Paróquia São Francisco de Assis</title>
-
+    <title>Paróquia Conectada - São Francisco de Assis</title>
     <link rel="stylesheet" href="style.css" />
-
     <script src="script.js" defer></script>
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 </head>
-<header class="site-header">
-    <div class="container header-content">
 
-        <a href="index.html" class="brand">
-            <span class="brand-title">Paróquia Conectada<strong> São Francisco de Assis</strong></span>
-        </a>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
 
-        <button
-            class="menu-toggle"
-            id="menu-toggle"
-            type="button"
-            aria-label="Abrir menu"
-            aria-expanded="false"
-            aria-controls="site-nav"
-        >
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+            <a href="index.html" class="brand">
+                <span class="brand-title">
+                    Paróquia <strong>Conectada</strong>
+                </span>
+                <span class="brand-subtitle">São Francisco de Assis</span>
+            </a>
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="site-nav"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" id="site-nav">
+                <a href="index.html">Início</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="#">Formações</a>
+                <a href="reforma.html">Reforma</a>
+                <a href="#">Contato</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="welcome">
+            <h1>Bem-vindo à Paróquia Conectada - São Francisco de Assis</h1>
+            <p>
+                Acompanhe missas, eventos e participe da nossa comunidade.
+            </p>
+        </section>
 
-        <nav class="site-nav" id="site-nav">
-            <a href="index.html">Início</a>
-            <a href="eventos.html">Eventos</a>
-            <a href="#">Formações</a>
-            <a href="reforma.html">Reforma</a>
-            <a href="#">Contato</a>
-        </nav>
+        <section class="cards">
+            <article class="card">
+                <h2>📅 Próxima Missa</h2>
+                <p>
+                    Domingo, 29 de Novembro, às 7h e às 18h.
+                </p>
+                <a href="eventos.html">Ver eventos</a>
+            </article>
 
-    </div>
-</header>
-
-  <main class="container">
-    <h2> Bem-vindo à Paróquia Conectada - São Francisco de Assis </h2>
-    <p>Acompanhe missas, eventos e participe da nossa comunidade.</p>
-
-    <div class="cards">
-      <div class="card">
-        <h3>📅 Próxima Missa</h3>
-        <p>Domingo, 14 de Junho, ás 7h e as 18h </p>
-        <a href="#">Ver eventos</a>
-      </div>
-      <div class="card">
-        <h3>💚 Ação Social</h3>
-        <p>Todo terceiro Domingo do mês - Doações de Alimentos antes das Missas</p>
-        <a href="#">Saiba mais</a>
-      </div>
-      <div class="card">
-        <h3>📘 Formação Comunitária</h3>
-        <p>Fique por dentro das formações da nossa Paróquia!</p>
-        <a href="#">Inscrever-se agora</a>
-      </div>
-    </div>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>Siga-nos:</p>
-      <div class="social">
-        <a href="#">🌐</a>
-        <a href="#">📘</a>
-        <a href="https://www.instagram.com/paroquiasaofranciscocp/">📸</a>
-      </div>
-    </div>
-  </footer>
+            <article class="card">
+                <h2>💚 Ação Social</h2>
+                <p>
+                    Todo terceiro domingo do mês - Doações de alimentos antes das missas.
+                </p>
+                <a href="eventos.html">Saiba mais</a>
+            </article>
+            <article class="card">
+                <h2>📘 Formação Comunitária</h2>
+                <p>
+                    Fique por dentro das formações da nossa paróquia!
+                </p>
+                <a href="#">Inscrever-se agora</a>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>Siga-nos:</p>
+            <div class="social">
+                <a href="#" aria-label="Site oficial">🌐</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a
+                    href="https://www.instagram.com/paroquiasaofranciscocp/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                >📸</a>
+            </div>
+            <p class="copyright">
+                © 2026 Paróquia Conectada - São Francisco de Assis.
+            </p>
+        </div>
+    </footer>
 </body>
 </html>
