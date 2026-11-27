@@ -18,8 +18,6 @@ body {
   padding: 20px;
 }
 
-/* CABEÇALHO */
-
 .site-header {
     background-color: #ffffff;
     border-bottom: 1px solid #e8e5dc;
@@ -47,8 +45,6 @@ body {
     color: #735c3a;
 }
 
-/* NAVEGAÇÃO */
-
 .site-nav {
     display: flex;
     align-items: center;
@@ -65,8 +61,6 @@ body {
 .site-nav a:hover {
     color: #8a7130;
 }
-
-/* BOTÃO DO MENU MOBILE */
 
 .menu-toggle {
     display: none;
@@ -150,4 +144,49 @@ footer .social a {
   margin: 0 10px;
   font-size: 20px;
   text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    .header-content {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .site-nav {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        padding: 10px 20px;
+        background-color: #ffffff;
+        border: 1px solid #e8e5dc;
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+
+        z-index: 10;
+    }
+
+    .site-nav.active {
+        display: flex;
+    }
+
+    .site-nav a {
+        padding: 12px 0;
+        border-bottom: 1px solid #eeeeee;
+    }
+
+    .site-nav a:last-child {
+        border-bottom: none;
+    }
 }
